@@ -42,5 +42,27 @@
       "Website": 414
     },
     "total": 1232106
+  },
+  "2026-12-11": {
+    "platforms": {
+      "TikTok": 1400000,
+      "Instagram": 65698,
+      "Facebook": 100028,
+      "YouTube": 8110,
+      "X": 2857,
+      "Website": 412
+    },
+    "total": 1577105
+  },
+  "2026-12-12": {
+    "platforms": {
+      "TikTok": 1400000,
+      "Instagram": 42682,
+      "Facebook": 80858,
+      "YouTube": 13457,
+      "X": 18061,
+      "Website": 435
+    },
+    "total": 1555493
   }
 }

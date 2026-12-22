@@ -86,5 +86,38 @@
       "Website": 377
     },
     "total": 1397688
+  },
+  "2026-12-17": {
+    "platforms": {
+      "TikTok": 357400,
+      "Instagram": 39286,
+      "Facebook": 181442,
+      "YouTube": 19987,
+      "X": 9721,
+      "Website": 406
+    },
+    "total": 608242
+  },
+  "2026-12-18": {
+    "platforms": {
+      "TikTok": 390400,
+      "Instagram": 55649,
+      "Facebook": 254178,
+      "YouTube": 36056,
+      "X": 6129,
+      "Website": 481
+    },
+    "total": 742893
+  },
+  "2026-12-19": {
+    "platforms": {
+      "TikTok": 1100000,
+      "Instagram": 94288,
+      "Facebook": 237923,
+      "YouTube": 114089,
+      "X": 3724,
+      "Website": 457
+    },
+    "total": 1550481
   }
 }

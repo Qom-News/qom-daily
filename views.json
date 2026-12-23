@@ -130,5 +130,38 @@
       "Website": 491
     },
     "total": 1680330
+  },
+  "2026-12-15": {
+    "platforms": {
+      "TikTok": 1100000,
+      "Instagram": 18234,
+      "Facebook": 75481,
+      "YouTube": 12170,
+      "X": 3633,
+      "Website": 536
+    },
+    "total": 1210054
+  },
+  "2026-12-16": {
+    "platforms": {
+      "TikTok": 1500000,
+      "Instagram": 32682,
+      "Facebook": 111544,
+      "YouTube": 15810,
+      "X": 4135,
+      "Website": 548
+    },
+    "total": 1664719
+  },
+  "2026-12-21": {
+    "platforms": {
+      "TikTok": 835400,
+      "Instagram": 61890,
+      "Facebook": 204722,
+      "YouTube": 114892,
+      "X": 18275,
+      "Website": 764
+    },
+    "total": 1235943
   }
 }

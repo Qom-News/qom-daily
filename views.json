@@ -164,6 +164,17 @@
     },
     "total": 1235943
   },
+  "2026-12-22": {
+    "platforms": {
+      "TikTok": 837600,
+      "Instagram": 80142,
+      "Facebook": 280451,
+      "YouTube": 83702,
+      "X": 11824,
+      "Website": 710
+    },
+    "total": 1294429
+  },
   "2026-12-23": {
     "platforms": {
       "TikTok": 885400,
@@ -185,5 +196,38 @@
       "Website": 1011
     },
     "total": 1294273
+  },
+  "2026-12-25": {
+    "platforms": {
+      "TikTok": 546200,
+      "Instagram": 123809,
+      "Facebook": 349910,
+      "YouTube": 47172,
+      "X": 6834,
+      "Website": 1164
+    },
+    "total": 1075089
+  },
+  "2026-12-26": {
+    "platforms": {
+      "TikTok": 255600,
+      "Instagram": 108892,
+      "Facebook": 284664,
+      "YouTube": 102761,
+      "X": 5484,
+      "Website": 1881
+    },
+    "total": 759282
+  },
+  "2026-12-27": {
+    "platforms": {
+      "TikTok": 216300,
+      "Instagram": 27966,
+      "Facebook": 282111,
+      "YouTube": 98356,
+      "X": 10112,
+      "Website": 2366
+    },
+    "total": 637211
   }
 }
